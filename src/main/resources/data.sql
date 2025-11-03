@@ -1,0 +1,3 @@
+INSERT INTO TBL_CARRO (marca, modelo, ano_fabricacao, cor, preco, placa) VALUES ('Ford', 'Mustang GT', 2023, 'Vermelho', 350000.00, 'ABC1234');
+INSERT INTO TBL_CARRO (marca, modelo, ano_fabricacao, cor, preco, placa) VALUES ('Chevrolet', 'Camaro SS', 2022, 'Amarelo', 320000.00, 'DEF5678');
+INSERT INTO TBL_CARRO (marca, modelo, ano_fabricacao, cor, preco, placa) VALUES ('Volkswagen', 'Fusca', 1970, 'Azul', 25000.00, 'GHI9012');
